@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+body{
+    background-color: hsl(264, 100%, 98%);
+    margin: 0 auto;
+    min-height:100vh;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+main{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width:1200px;
+}
+.box{
+    padding:30px;
+    border-radius:10px;
+    color:white;
+    margin: 0.8em;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    margin: 0.3em;
+}
+.one{
+    background-color: hsl(263, 55%, 52%);
+    grid-column: span 2;
+    
+}
+.strong-text{
+    font-weight: 500;
+    font-size: 1.2em;
+    padding-bottom: 1.1em;
+}
+.small-text{
+    font-weight: 400;
+    font-size: 0.8em;
+    padding: 0.2em;
+}
+.header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1.2em;
+}
+.header-text{
+    display: flex;
+    flex-direction: column;
+    gap: 0.1em;
+}
+.header img{
+    border: 2px solid hsl(264, 82%, 80%);
+    border-radius: 50%;
+    width: 1.5em;
+    height: auto;
+}
+.header h1{
+    font-size: 0.6em;
+    color:hsl(214, 17%, 92%);
+    font-weight: 500;
+}
+.header p{
+    display: flex;
+    flex-direction: column;
+    font-size: 0.5em;
+    color:hsl(214, 17%, 92%);
+}
+.two{
+    background-color: hsl(217, 19%, 35%);   
+}
+.exception{
+    border: none;
+}
+.three{
+    background-color: white;
+    color:hsl(0, 0%, 7%);
+    grid-row:span 2;
+    
+}
+.kira h1{
+    color: hsl(224, 10%, 45%);
+    font-weight: 600;
+}
+.kira p{
+    color:hsl(217, 19%, 35%);
+    font-weight: 400;
+}
+.strong-speciaux{
+    color: hsl(217, 19%, 35%);
+    font-weight: 600;
+}
+.small-speciaux{
+    font-size: 0.8em;
+    font-weight: 500;
+    color: hsl(224, 10%, 45%);
+}
+.four{
+    background-color: white;
+    color:hsl(0, 0%, 7%);
+    
+    
+}
+.five{
+    background-color: hsl(219, 29%, 14%);
+    grid-column: span 2;
+    
+}
+.attribution a{
+    text-decoration: none;
+    color: palevioletred;
+}
+.attribution a:hover{
+    color: red;
+}
+@media (max-width: 768px) {
+    main {
+        display: flex;
+        flex-direction: column;
+        gap: 1.0em;
+    }
+}
